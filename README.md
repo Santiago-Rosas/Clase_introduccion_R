@@ -19,7 +19,7 @@ Para seguir la clase, descarga los siguientes archivos:
 
 Descargar el script principal:
 
-➡️ [Descargar `clase_Intro.R`](https://github.com/Santiago-Rosas/Clase_introduccion_R/blob/main/clase_Intro.R)
+➡️ [Descargar clase_Intro.R](https://github.com/Santiago-Rosas/Clase_introduccion_R/raw/main/clase_Intro.R)
 
 Este archivo contiene los **comandos y ejemplos que utilizaremos durante la clase**.
 
@@ -29,7 +29,7 @@ Este archivo contiene los **comandos y ejemplos que utilizaremos durante la clas
 
 Usaremos un conjunto de datos del **Titanic** para practicar carga de datos y visualización.
 
-➡️ [Descargar `titanic.csv`](https://github.com/datasciencedojo/datasets/blob/master/titanic.csv)
+➡️ [Descargar titanic.csv](https://github.com/datasciencedojo/datasets/raw/master/titanic.csv)
 
 Este dataset contiene información de pasajeros del Titanic, incluyendo variables como:
 
