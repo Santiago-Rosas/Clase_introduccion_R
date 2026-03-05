@@ -9,15 +9,47 @@ También aprenderemos cómo **importar datos en distintos formatos** comunes uti
 
 Finalmente, se introducirá la **visualización de datos** utilizando la librería `ggplot2`, una de las herramientas más populares en R para crear gráficos claros y flexibles. Se mostrarán ejemplos sencillos de cómo generar gráficas básicas para explorar y comunicar resultados.
 
-## Contenidos principales
+---
+
+# Material de la clase
+
+Para seguir la clase, descarga los siguientes archivos:
+
+### Script de la clase
+
+Descargar el script principal:
+
+➡️ [Descargar `clase_Intro.R`](https://github.com/Santiago-Rosas/Clase_introduccion_R/blob/main/clase_Intro.R)
+
+Este archivo contiene los **comandos y ejemplos que utilizaremos durante la clase**.
+
+---
+
+### Datos de ejemplo
+
+Usaremos un conjunto de datos del **Titanic** para practicar carga de datos y visualización.
+
+➡️ [Descargar `titanic.csv`](https://github.com/datasciencedojo/datasets/blob/master/titanic.csv)
+
+Este dataset contiene información de pasajeros del Titanic, incluyendo variables como:
+
+- edad
+- sexo
+- clase
+- tarifa del boleto
+- supervivencia
+
+---
+
+# Contenidos principales
 
 En este repositorio encontrarás ejemplos y scripts que cubren:
 
-- Comandos básicos en R
-- Tipos de objetos y estructuras de datos
-- Funciones básicas de R base
-- Importación de datos en distintos formatos
-- Exploración básica de datos
+- Comandos básicos en R  
+- Tipos de objetos y estructuras de datos  
+- Funciones básicas de R base  
+- Importación de datos en distintos formatos  
+- Exploración básica de datos  
 - Visualización de datos con `ggplot2`
 
-El enfoque del curso es **práctico**, por lo que la mayoría de los materiales consisten en ejemplos que pueden ejecutarse directamente en R o RStudio.
+El enfoque del curso es **práctico**, por lo que la mayoría de los materiales consisten en ejemplos que pueden ejecutarse directamente en **R o RStudio**.
