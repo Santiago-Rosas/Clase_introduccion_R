@@ -15,6 +15,10 @@ Finalmente, se introducirá la **visualización de datos** utilizando la librer�
 
 Para seguir la clase, descarga los siguientes archivos:
 
+⬇️ Descargar todo el material de la clase
+
+https://github.com/Santiago-Rosas/Clase_introduccion_R/archive/refs/heads/main.zip
+
 ### Script de la clase
 
 Descargar el script principal:
@@ -53,3 +57,5 @@ En este repositorio encontrarás ejemplos y scripts que cubren:
 - Visualización de datos con `ggplot2`
 
 El enfoque del curso es **práctico**, por lo que la mayoría de los materiales consisten en ejemplos que pueden ejecutarse directamente en **R o RStudio**.
+
+
